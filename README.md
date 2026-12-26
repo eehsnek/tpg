@@ -8,3 +8,8 @@ Poppler / `pdftoppm`
 
 For Example:
 `pdftoppm -png -r 150 "TPG-August-2023.pdf" "August-2023"`
+
+For the Front Cover:
+Page Size: 18.75 cm x 25 cm (4:5)
+Font Style: Georgia
+Font Size: 15, 60
